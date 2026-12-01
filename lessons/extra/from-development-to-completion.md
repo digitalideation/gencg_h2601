@@ -12,7 +12,7 @@ Today is our last working session before the final presentation. You will have t
 | 25 min | Review your journal and prepare your priorities |
 | 25 min | Discuss your plan in groups of two or three |
 | 10 min | Break |
-| 50 min | Independent work and individual conversations with the teacher |
+| 50 min | Independent work and individual conversations with lecturer |
 | 20 min | Final presentation and delivery expectations |
 | 10 min | Adjust your plan and close |
 | **150 min** | |
@@ -89,7 +89,7 @@ This is a conversation about priorities, not another formal critique. Everyone s
 
 Start working on a task from your **Must do** list, either on your project or your journal.
 
-During this time, each of you will have a short individual conversation with the teacher to review your priorities and resolve any remaining uncertainties.
+During this time, each of you will have a short individual conversation with lecturer to review your priorities and resolve any remaining uncertainties.
 
 ## 5. Prepare for the final presentation
 
