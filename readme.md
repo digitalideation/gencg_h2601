@@ -107,7 +107,7 @@ The exact exercises may evolve, but the course follows this general progression:
     Development, testing and iteration. Optional activity: [Peer Feedback Workshop](./lessons/extra/peer-feedback.md).
 
 11. **Final Project: Critique & Revision**
-    Share a meaningful draft, receive feedback and revise.
+    Review progress, prioritise remaining work and prepare for the final presentation: [From Development to Completion](./lessons/extra/from-development-to-completion.md).
 
 12. **Final Presentation & Critique**
     Present the finished work and its process.
